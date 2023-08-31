@@ -1,0 +1,10 @@
+[
+    {
+        "Name": "chromium_tools_acid3",                   # 上游开源软件名全称
+        "License": "Khronos Group License",         # 上游开源软件中包含的许可证信息
+        "License File": "LICENSE"     # 许可证所在文件路径
+        "Version Number": "6be0a66a1ebd7ebc5abc1b2f405a945f6d871521",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/acid3.git@6be0a66a1ebd7ebc5abc1b2f405a945f6d871521",   # 上游软件包发布地址
+        "Description": "chromium工具"           # 开源软件功能描述
+    }
+]
