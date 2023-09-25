@@ -68,13 +68,13 @@ used to filter file path.
         <filefilterlist>
             <filefilter name="defaultPolicyFilter"
                 desc="Filters for compatibility,license header policies">
+                <filteritem type="filepath" name="README.OpenSource" desc="Filter Readme.opensource files" />
             </filefilter>
 
             <filefilter name="defaultFilter">
             </filefilter>
 
             <filefilter name="binaryFileTypePolicyFilter">
-                <filteritem type="filepath" name="README.OpenSource" desc="工具误报" />
                 <filteritem type="filepath" name="acid3.acidtests.org/.*png" desc="Chromium原生二进制文件，不会使用" />
                 <filteritem type="filepath" name="acid3.acidtests.org/favicon.ico" desc="Chromium原生二进制文件，不会使用" />
                 <filteritem type="filepath" name="acid3.acidtests.org/font.ttf" desc="Chromium原生二进制文件，不会使用" />
