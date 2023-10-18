@@ -1,10 +1,11 @@
 [
     {
-        "Name": "acid3",                   # 上游开源软件名全称
-        "License": "Public domain",         # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE"     # 许可证所在文件路径
+        "Name": "acid3",                   
+        "License": "Public domain",         
+        "License File": "LICENSE",     
         "Version Number": "6be0a66a1ebd7ebc5abc1b2f405a945f6d871521",
-        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/acid3.git@6be0a66a1ebd7ebc5abc1b2f405a945f6d871521",   # 上游软件包发布地址
-        "Description": "chromium工具"           # 开源软件功能描述
+        "Owner": "jinchanggang@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/acid3.git@6be0a66a1ebd7ebc5abc1b2f405a945f6d871521",  
+        "Description": "chromium工具"         
     }
 ]
