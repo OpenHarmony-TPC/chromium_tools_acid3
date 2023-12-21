@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "acid3",                   
+        "License": "Public domain",         
+        "License File": "LICENSE",     
+        "Version Number": "6be0a66a1ebd7ebc5abc1b2f405a945f6d871521",
+        "Owner": "jinchanggang@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/acid3.git@6be0a66a1ebd7ebc5abc1b2f405a945f6d871521",  
+        "Description": "chromium工具"         
+    }
+]
